@@ -8,7 +8,7 @@ I build production-ready full-stack systems and turn ML research (computer visio
 
 ---
 
-### Proof of work
+### Projects
 
 **[TracePilot AI](https://github.com/AbdulrahmanQht/TracePilot-Ai)** — live at [trace-pilot.dev](https://trace-pilot.dev)
 Polyglot microservices platform (Spring Boot · FastAPI · React · RabbitMQ) with a CrewAI multi-agent auditing pipeline, JWT/OAuth2 auth, dead-letter queues, and OpenTelemetry/Jaeger tracing.
